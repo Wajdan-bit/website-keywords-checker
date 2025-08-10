@@ -1,0 +1,7 @@
+flask
+flask-cors
+beautifulsoup4
+requests
+pandas
+openpyxl
+gunicorn
